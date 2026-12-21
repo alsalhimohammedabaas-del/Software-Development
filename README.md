@@ -9,6 +9,13 @@ A simple Python project that helps people create group orders by checking the nu
 3. Use the project rules to check whether the order can be created.
 4. Check the order status after someone leaves the group.
 
+## How to run tests:
+
+1. Make sure Python is installed.
+2. Install pytest using `py -m pip install pytest`.
+3. Run the tests using `py -m pytest`.
+4. Check that all tests pass before submitting changes.
+
 ## How to add a change:
 
 1. Create a new branch.
@@ -19,7 +26,7 @@ A simple Python project that helps people create group orders by checking the nu
 
 ## Team:
 
-Basel ALAhmadi
-Basel ALJuhani
-Mohammed ALsalhi
+Basel ALAhmadi  
+Basel ALJuhani  
+Mohammed ALsalhi  
 Sultan AlOtaibi
